@@ -1,6 +1,6 @@
 {
   "$schema": "./schemas/config.schema.json",
-  "frameworkVersion": "0.219.0",
+  "frameworkVersion": "0.223.0",
   "project": {
     "name": "AiHeroRat",
     "summary": "C# .NET 10 MCP server, shipped as a dotnet global tool, that gives AI agents local web search.",
