@@ -4,7 +4,7 @@ C# .NET 10 MCP server, shipped as a dotnet global tool, that gives AI agents loc
 
 > Domain: Lets AI coding agents such as Claude Code search the web through a local Model Context Protocol server.
 > Stacks: dotnet, mcp, github, ai-raccoon, changelog
-> Scaffolded by ai-badger 0.223.0. Source of truth for this file: `.ai-badger/AGENTS.override.md`.
+> Scaffolded by ai-badger 0.224.0. Source of truth for this file: `.ai-badger/AGENTS.override.md`.
 
 ## Commands
 
